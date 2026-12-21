@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tranthithuhien – Giáo dục cảm xúc cho trẻ mầm non</title>
+<meta name="claude:search" content="Trang giáo dục cảm xúc cho trẻ mầm non tên tranthithuhien. Trẻ chạm vào khuôn mặt để gọi tên cảm xúc, phụ huynh xem hoạt động tại nhà và cách phối hợp với giáo viên.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f9ff;--card:#fff;--ink:#17325c;--line:#cfe0f5;--blue:#1d5fbf;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101b30;--card:#1a2944;--ink:#eaf2ff;--line:#304568;--blue:#8fbcff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101b30;--card:#1a2944;--ink:#eaf2ff;--line:#304568;--blue:#8fbcff;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Nunito,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 18px 48px}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.25}
+h1{font-size:clamp(30px,7vw,46px);margin:8px 0}
+h2{color:var(--blue);margin:40px 0 10px}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+a{color:var(--blue);font-weight:700}
+.faces{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+button{font:700 17px Nunito,system-ui,sans-serif;color:#17325c;border:3px solid transparent;border-radius:22px;padding:10px 4px;cursor:pointer}
+button span{display:block;font-size:46px}
+button[aria-pressed="true"]{border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#say{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;margin-top:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}
+summary{font-weight:700;cursor:pointer}
+footer{margin-top:40px;border-top:2px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#camxuc">Cảm xúc của bé</a><a href="#onha">Hoạt động tại nhà</a><a href="#phoihop">Nhà trường và gia đình</a></nav>
+<h1>Hôm nay con cảm thấy thế nào?</h1>
+<p>Góc giáo dục cảm xúc của cô Trần Thị Thu Hiền, nơi cô giáo, phụ huynh và các bé cùng học cách gọi tên và chia sẻ cảm xúc.</p>
+
+<h2 id="camxuc">Bé chọn một khuôn mặt</h2>
+<div class="faces" id="faces">
+<button style="background:#ffe27a" aria-pressed="false" data-t="Con đang vui! Con hãy kể cho bố mẹ nghe điều gì làm con vui nhé."><span>😄</span>Vui</button>
+<button style="background:#b9d8ff" aria-pressed="false" data-t="Con đang buồn. Buồn thì có thể khóc. Con xin một cái ôm nhé."><span>😢</span>Buồn</button>
+<button style="background:#ffb3a7" aria-pressed="false" data-t="Con đang tức giận. Mình cùng hít vào thật sâu, rồi thở ra như thổi nến, 3 lần."><span>😠</span>Tức giận</button>
+<button style="background:#dcc8ff" aria-pressed="false" data-t="Con đang sợ. Con nắm tay người lớn và nói cho người lớn biết con sợ gì."><span>😨</span>Sợ hãi</button>
+<button style="background:#ffd3ec" aria-pressed="false" data-t="Con đang ngạc nhiên. Con vừa thấy điều gì mới thế?"><span>😲</span>Ngạc nhiên</button>
+<button style="background:#c4eecb" aria-pressed="false" data-t="Con đang bình yên. Thật dễ chịu! Con muốn vẽ tranh hay đọc truyện?"><span>😌</span>Bình yên</button>
+</div>
+<p id="say" aria-live="polite">Con chạm vào khuôn mặt giống mình nhất. Bố mẹ đọc to lời nhắn cho con nghe.</p>
+
+<h2 id="onha">Hoạt động tại nhà</h2>
+<details open><summary>Trò chuyện trước giờ ngủ (5 phút)</summary><p>Hỏi con: “Hôm nay điều gì làm con vui? Điều gì làm con buồn?”. Lắng nghe, chưa vội khuyên.</p></details>
+<details><summary>Soi gương đoán cảm xúc</summary><p>Bố mẹ làm mặt vui, buồn, giận để con đoán, sau đó đổi vai.</p></details>
+<details><summary>Góc bình tĩnh</summary><p>Chuẩn bị một góc nhỏ có gối ôm, sách tranh để con đến khi cần dịu lại. Đây không phải là chỗ phạt.</p></details>
+<details><summary>Đọc truyện và hỏi</summary><p>Dừng ở một trang và hỏi: “Bạn ấy đang cảm thấy gì? Nếu là con, con sẽ làm gì?”</p></details>
+
+<h2 id="phoihop">Nhà trường và gia đình</h2>
+<p>Ở lớp, cô giúp bé nhận biết cảm xúc qua trò chơi, truyện kể và trò chuyện. Ở nhà, phụ huynh cùng con thực hành và chia sẻ lại với cô vào giờ đón, trả trẻ:</p>
+<ul><li>Cảm xúc con hay thể hiện gần đây</li><li>Tình huống khiến con khó bình tĩnh</li><li>Cách đã giúp con dịu lại</li></ul>
+<footer>tranthithuhien, giáo dục cảm xúc cho trẻ mầm non</footer>
+</main>
+<script>
+const say=document.getElementById('say'),bs=document.querySelectorAll('#faces button');
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));say.textContent=b.dataset.t});
+</script>
+</body>
+</html>
